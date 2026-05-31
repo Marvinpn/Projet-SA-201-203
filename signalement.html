@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="fr">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Signalement — Étudiant</title>
+        <link rel="stylesheet" href="signalement.css"/>
+    </head>
+    <body>
+        <nav class="navbar">
+    <div class="nav-logo">Stage<span>MMI</span></div>    
+  </nav>
+  
+
+  <aside class="sidebar">
+    <ul class="sidebar-nav">
+      <li><a href="dashboard.php" > Dashboard</a></li>
+      <li><a href="#">Offres de stage</a></li>
+      <li><a href="convention.html">Ma convention</a></li>
+      <li><a href="#">Mon stage</a></li>
+      <li><a href="evaluation.html">Évaluations</a></li>
+      <li><a href="signalement.html" class="active">Signalement</a></li>
+      <li><a href="#">Historique</a></li>
+    </ul>
+     <div class="sidebar-user">
+              <li><a href="deconnexion.php"> Déconnexion</a></li>
+
+      <div class="user-info">
+        <div class="user-name">à modifier</div>
+        <div class="user-role">Étudiant MMI</div>
+      </div>
+    </div>
+  </aside>
+
+  <div class="main"> <h1>Signalement</h1>
+
+    <div class ="card">
+            <div class="card-title">Signalez un problème</div>
+            <div class="form-group">
+            <label class="form-label">Date du problème :</label>
+            <input type="date" class="form-input" value="a modifier"/>
+          
+            <label class="form-label">Description :</label>
+            <textarea class="form-textarea" placeholder="Décrivez votre problème..."></textarea>
+            </div>
+         <button type="submit" class="btn-primary"> Envoyer le signalement</button>
+    </div>
+    </div>
+    </body>
+</html>

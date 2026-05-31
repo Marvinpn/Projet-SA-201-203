@@ -1,0 +1,291 @@
+
+:root {
+    --bleu: #1a56db;
+    --bleu-clair: #e8f0fe;
+    --gris: #f5f5f5;
+    --gris-texte: #666666;
+    --noir: #333333;
+    --blanc: #ffffff;
+    --font-titre: 'Poppins', sans-serif;
+    --font-corps: 'Roboto', sans-serif;
+    --radius: 12px;
+}
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+
+
+
+body {
+    font-family: var(--font-corps);
+    color: var(--noir);
+    background-color: var(--blanc);
+}
+
+
+
+.navbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 20px 60px;
+    border-bottom: 1px solid #e8e8e8;
+    position: sticky;
+    top: 0;
+    background: white;
+    z-index: 100;
+}
+
+.nav-logo {
+    font-family: sans-serif;
+    font-size: 1.4rem;
+    font-weight: 800;
+}
+
+.nav-logo span {
+    color: var(--bleu);
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 36px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: var(--noir);
+    font-size: 0.95rem;
+    font-weight: 500;
+    transition: color 0.2s;
+}
+
+.nav-links a:hover {
+    color: var(--bleu);
+}
+
+.btn-nav {
+    background: var(--bleu);
+    color: white;
+    padding: 10px 22px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-size: 0.9rem;
+    font-weight: 500;
+    transition: transform 0.2s, background 0.2s;
+}
+
+
+
+body:has(.sidebar)  {
+    display: grid;
+    grid-template-columns: 260px 1fr;
+    grid-template-rows: 70px calc(100vh - 70px);
+    grid-template-areas: 
+    "navbar navbar" 
+    "sidebar main";
+    background-color: var(--gris);
+    height: 100vh;
+    overflow: hidden;
+    margin: 0;
+    padding: 0;
+    align-items: stretch;
+}
+
+
+.navbar {
+    grid-area: navbar;
+    height: 70px;
+    background-color: var(--blanc);
+    border-bottom: 1px solid #e8e8e8;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 40px;
+}
+
+
+.sidebar {
+    grid-area: sidebar;
+    width: 260px;
+    background-color: var(--blanc);
+    border-right: 1px solid #e8e8e8;
+    display: flex;
+    top: 70px;
+    padding: 30px 20px;
+    flex-direction: column;
+    height: 100%;
+    flex-shrink: 0;
+
+}
+
+
+.sidebar-logo {
+    font-family: sans-serif;
+    font-size: 1.4rem;
+    font-weight: 800;
+    margin-bottom: 40px;
+    padding-left: 10px;
+}
+
+
+
+.sidebar-logo span {
+    color: var(--bleu);
+}
+
+
+.sidebar-nav {
+    list-style-type: none;
+    flex-grow: 1;
+    gap: 8px;
+    flex-direction: column;
+}
+
+.sidebar-nav a {
+    display: flex;
+    align-items: center;
+    font-weight: 500;
+    padding:12px 16px;
+    font-size: 0.95rem;
+    font-family: var(--font-corps);
+    border-radius: 8px;
+    gap: 12px;
+    transition: all 0.2s ;
+    text-decoration: none;
+    color: var(--gris-texte);
+}
+
+.sidebar-nav a i {
+    font-size: 1.2rem;
+    
+}
+
+
+.sidebar-nav a:hover , .sidebar-nav a.active {
+    color: var(--bleu);
+    background-color: var(--bleu-clair);
+}
+
+.sidebar-nav a.active{
+    font-weight: 600;
+}
+
+
+
+
+.main {
+    grid-area: main;
+    padding: 40px;
+    overflow-y: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+.topbar-title {
+    font-family: sans-serif;
+    font-size: 2rem;
+    font-weight: 800;
+    color: var(--bleu);
+}
+
+
+.notes-card {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr); 
+    gap: 20px;
+}
+
+.card-1, .card-2, .card-3, .card-4 {
+    background-color: var(--blanc);
+    border-radius: var(--radius);
+    padding: 30px 20px;
+    border: 1px solid #e8e8e8;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    min-height: 170px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.01);
+}
+
+.card-3 .note {
+    color: #ffb302;
+}
+
+.notes-card h4 {
+    font-family: sans-serif;
+    font-size: 0.95rem;
+    font-weight: 700;
+    color: var(--gris-texte);
+}
+
+.note-rapport {
+    display: flex;
+    align-items: baseline;
+}
+
+.note {
+    font-family: sans-serif;
+    font-size: 2.2rem;
+    font-weight: 800;
+    color: var(--bleu);
+}
+
+.note-max {
+    font-family: sans-serif;
+    font-size: 0.9rem;
+    color: #000000;
+    margin-left: 2px;
+}
+
+.jury-member {
+    font-weight: 700;
+    color: var(--noir);
+}
+
+.grid-1 , .grid-2 {
+    background-color: var(--blanc);
+    border-radius: var(--radius);
+    padding: 30px;
+    border: 1px solid #e8e8e8;
+}
+
+.grid-title {
+    font-family: sans-serif;
+    font-size: 1.3rem;
+    font-weight: 800;
+    margin-bottom: 10px;
+   
+}
+
+
+.form-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 14px 0;
+    border-bottom: 1px solid #f5f5f5;
+    width: 100%;
+}
+
+.form-row label {
+    font-size: 0.9rem;
+    color: var(--gris-texte);
+}
+
+.form-row input {
+    border: none;
+    background: transparent;
+    text-align: right;
+    font-size: 0.95rem;
+    color: var(--noir);
+    outline: none;
+    width: 65%;
+    pointer-events: none;
+}

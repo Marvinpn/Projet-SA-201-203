@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Dashboard</title>
+    <link rel="stylesheet" href="evaluation_enseignant.css">
+</head>
+<body>
+  <nav class="navbar">
+    <div class="nav-logo">Stage<span>MMI</span></div>    
+  </nav>
+  
+
+  <aside class="sidebar">
+    <ul class="sidebar-nav">
+      <li><a href="dashboard_enseignant.php" > Dashboard</a></li>
+      <li><a href="stagiaires.html">Mes stagiaires</a></li>
+      <li><a href="visite.html" >Visites de suivi</a></li>
+      <li><a href="evaluation-enseignant.html" class="active">Évaluations</a></li>
+      <li><a href="signalement-enseignant.html">Signalement</a></li>
+    </ul>
+     <div class="sidebar-user">
+              <li><a href="deconnexion.php"> Déconnexion</a></li>
+
+      <div class="user-info">
+        <div class="user-name">à modifier</div>
+        <div class="user-role">Enseignant</div>
+      </div>
+    </div>
+  </aside>
+
+  <div class="main"> 
+    <div class="topbar">
+        <h1>Saisir les notes de l'évaluation</h1>
+    </div>
+
+    
+<div class ="card">
+    <div class="card-title">  Évaluations</div>
+    <label for="stagiaires">Stagiaires :</label>
+                <select id="stagiaires" name="stagiaires" required>
+                    <option value="">Sélectionnez un stagiaire</option>
+                    <option value="etudiant">a modifier </option>
+                    <option value="enseignant">à modifier </option>
+                    <option value="admin">a modifier </option>
+                </select>
+
+                    <div class="info-card">
+                        <p class="info-label">Stage </p>
+                        <p class="info-value">à modifier</p>
+                    </div>
+                    <div class="info-card">
+                        <p class="info-label">Entreprise </p>
+                        <p class="info-value">à modifier</p>
+                    </div>
+                    <div class="info-card">
+                        <p class="info-label"> Maitre de stage </p>
+                        <p class="info-value">à modifier</p>
+                    </div>
+
+
+                <label for="date_visite">Date de la visite :</label>
+                <input type="date" id="date_visite" name="date_visite" required>
+
+                <label for="description_rapport">Rapport de la visite :</label>
+                <textarea id="description_rapport" name="description_rapport" placeholder="Observations..." required></textarea>
+
+                <label for="date_soutenance">Date de la soutenance :</label>
+                <input type="date" id="date_soutenance" name="date_soutenance" required>
+                </div>
+
+
+
+
+<div class="card-2">
+        <div class="card-title">   Note du stagiaire</div>
+        <div class="info-card-2">
+            <div class="info-label"> Note du rapport</div>
+            <input type="number" id="note" name="note" min="0" max="20" required>
+            <p> / 20</p>
+            
+            <div class="info-label"> Note de l'oral</div>
+            <input type="number" id="note_oral" name="note_oral" min="0" max="20" required>
+            <p> / 20</p>
+            
+
+            <div class="info-label"> Note de la présentation</div>
+            <input type="number" id="note_presentation" name="note_presentation" min="0" max="20" required>
+            <p> / 20</p>
+            
+
+            <div class="info-label"> Commentaire pour l'oral </div>
+            <textarea id="description_oral" name="description_oral" placeholder="Observations..." required></textarea>
+        
+
+            <div class="info-label"> Commentaire rapport</div>
+            <textarea id="description_commentaire" name="description_commentaire" placeholder="Observations..." required></textarea>
+            
+
+            <button type="submit" class="btn-primary">Enregistrer</button>
+        </div>
+
+</div>
+
+</body>
+</html>

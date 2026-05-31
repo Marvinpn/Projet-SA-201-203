@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Historique — Étudiant</title>
+  <link rel="stylesheet" href="../../css/style.css" />
+  <link rel="stylesheet" href="../../css/dashboard.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet"/>
+</head>
+<body>
+
+  <aside class="sidebar">
+    <div class="sidebar-logo">Stage<span>MMI</span></div>
+    <ul class="sidebar-nav">
+      <li><a href="dashboard.html"><span>🏠</span> Dashboard</a></li>
+      <li><a href="offres.html"><span>📋</span> Offres de stage</a></li>
+      <li><a href="convention.html"><span>📄</span> Ma convention</a></li>
+      <li><a href="mon-stage.html"><span>🏢</span> Mon stage</a></li>
+      <li><a href="evaluations.html"><span>⭐</span> Évaluations</a></li>
+      <li><a href="probleme.html"><span>⚠️</span> Signalement</a></li>
+      <li><a href="historique.html" class="active"><span>🕒</span> Historique</a></li>
+    </ul>
+    <div class="sidebar-user">
+        <li><a href="deconnexion.php"> Déconnexion</a></li>
+      <div class="user-info">
+        <div class="user-name">Martin Lucas</div>
+        <div class="user-role">Étudiant MMI</div>
+      </div>
+    </div>
+  </aside>
+
+  <div class="main">
+    <div class="topbar">
+      <div class="topbar-title">🕒 Historique</div>
+    </div>
+
+    <div class="content">
+      <div class="section-title">Mon historique</div>
+      <div class="section-sub">Toutes vos actions et événements liés à votre stage.</div>
+
+      <div class="card">
+        <div class="card-title">
+          Journal d'activité
+          <select class="form-select" style="width:auto;padding:6px 12px;font-size:0.82rem;">
+            <option>Toutes les actions</option>
+            <option>Offres</option>
+            <option>Convention</option>
+            <option>Évaluations</option>
+          </select>
+        </div>
+        <div class="historique-list">
+          <div class="histo-item">
+            <div class="histo-icon" style="background:var(--vert-clair);">⭐</div>
+            <div>
+              <div class="histo-action">Note finale reçue</div>
+              <div class="histo-desc">Note de 16.5/20 attribuée par le jury</div>
+            </div>
+            <span class="histo-date">10 juillet 2025</span>
+          </div>
+          <div class="histo-item">
+            <div class="histo-icon" style="background:var(--vert-clair);">📄</div>
+            <div>
+              <div class="histo-action">Rapport déposé</div>
+              <div class="histo-desc">Rapport de stage soumis pour évaluation</div>
+            </div>
+            <span class="histo-date">25 juin 2025</span>
+          </div>
+          <div class="histo-item">
+            <div class="histo-icon" style="background:var(--orange-clair);">⚠️</div>
+            <div>
+              <div class="histo-action">Problème signalé</div>
+              <div class="histo-desc">Absence du maître de stage</div>
+            </div>
+            <span class="histo-date">20 avril 2025</span>
+          </div>
+          <div class="histo-item">
+            <div class="histo-icon">📅</div>
+            <div>
+              <div class="histo-action">Visite tuteur effectuée</div>
+              <div class="histo-desc">Visite de M. Bernard Paul — rapport positif</div>
+            </div>
+            <span class="histo-date">15 mai 2025</span>
+          </div>
+          <div class="histo-item">
+            <div class="histo-icon" style="background:var(--vert-clair);">✅</div>
+            <div>
+              <div class="histo-action">Début du stage</div>
+              <div class="histo-desc">Stage débuté chez Agence Digitale Paris</div>
+            </div>
+            <span class="histo-date">01 avril 2025</span>
+          </div>
+          <div class="histo-item">
+            <div class="histo-icon" style="background:var(--vert-clair);">📄</div>
+            <div>
+              <div class="histo-action">Convention validée</div>
+              <div class="histo-desc">Convention CONV-2025-042 signée</div>
+            </div>
+            <span class="histo-date">28 mars 2025</span>
+          </div>
+          <div class="histo-item">
+            <div class="histo-icon">📋</div>
+            <div>
+              <div class="histo-action">Offre consultée</div>
+              <div class="histo-desc">Développeur Web Front-End — Agence Digitale Paris</div>
+            </div>
+            <span class="histo-date">10 mars 2025</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+</body>
+</html>

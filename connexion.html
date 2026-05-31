@@ -1,0 +1,40 @@
+<doctype html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Connexion</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class = "navbar">
+        <div class="nav-logo">Stage<span>MMI</span></div>
+    </nav>
+    <section class="connexion">
+        <div class="connexion-card">
+            <h2>Connexion</h2>
+            <form action="traitement_connexion.php" method="post">
+                <label for="email">Email :</label>
+                <input type="email" id="email" name="email" placeholder="etudiant@univ-eiffel.fr" required>
+
+                <label for="password">Mot de passe :</label>
+                <input type="password" id="password" name="password" placeholder="Votre mot de passe" required>
+
+                <select id="role" name="role" required>
+                    <option value="">Sélectionnez votre rôle</option>
+                    <option value="etudiant">Étudiant </option>
+                     <option value="enseignant">Enseignant  </option>
+                    <option value="admin">Responsable des stages / Admin </option>
+
+                </select>
+
+                <button type="submit" class="btn-primary">Se connecter</button>
+            </form>
+            <p class="form-footer"> Nouveau sur StageMMI ? <a href=inscription.html>Créer un compte</a></p>
+        </div>
+    </section>
+
+
+</body>
+</html>
+
+
